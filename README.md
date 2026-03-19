@@ -4,7 +4,7 @@ Today we're going to test and improve our coding skills by creating a simple gam
 
 ## Set up your Environment
 
-Fork this repository, clone it on your machine and create a new environment inside the folder. Don't forget to activate it for the assignment. 
+Use this template to create a new repository and select yourself as the owner, clone it on your machine and create a new environment inside the folder. Don't forget to activate it for the assignment. 
 
 ### **`macOS`** type the following commands : 
 
