@@ -53,4 +53,4 @@ UNTIL answer = 'Computer Science'
 
 
 
-You will find a nice beginners guide on how to write proper pseudocode [here](https://blog.usejournal.com/how-to-write-pseudocode-a-beginners-guide-29956242698).
+You will find a nice beginners guide on how to write proper pseudocode [here](https://www.geeksforgeeks.org/dsa/what-is-pseudocode-a-complete-tutorial/).
