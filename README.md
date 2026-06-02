@@ -1,64 +1,163 @@
-# Coding Challenge - Tic-Tac-Toe
+# Tic-Tac-Toe Coding Challenge
 
-Today we're going to test and improve our coding skills by creating a simple game of Tic-Tac-Toe in Python. 
+This is your first coding challenge: write a simple command-line Tic-Tac-Toe
+game in Python that two players can play against each other. Along the way you
+will practice planning a program before you write it, using program-design tools
+and splitting your code into small, focused functions. The repository gives you
+the assignment, a few supporting lessons, and a starter script to build on.
 
-## Set up your Environment
+## Learning Objectives
 
-Use this template to create a new repository and select yourself as the owner, clone it on your machine and create a new environment inside the folder. Don't forget to activate it for the assignment. 
+By the end of this repository, you should be able to:
 
-### **`macOS`** type the following commands : 
+- Break a programming problem into small, well-named functions before writing
+  code.
+- Apply program-design tools (flowcharts, requirements, skeleton code) to plan a
+  solution.
+- Write pseudocode to outline an algorithm before you implement it.
+- Build a working command-line Tic-Tac-Toe game in Python (board display, player
+  turns, win and draw detection).
+- Explain what `if __name__ == "__main__"` does and use it as a script entry
+  point.
+- Read Python error messages and stack traces to debug your own code.
+
+## Learning Path
+
+| File / Folder                                                | Description                                                                                                  |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| [**01 - Assignment**](01_assignment.md)                   | The coding challenge: build a command-line Tic-Tac-Toe game, with step-by-step suggestions.                  |
+| [**02 - Program Design**](02_program_design.md)           | Design tools (flowcharts, requirements, pseudocode, skeleton code) for planning a program before you code.   |
+| [**03 - Intro to Pseudocode**](03_intro_to_pseudocode.md) | A short primer on writing pseudocode to outline an algorithm.                                                |
+| [**Tic Tac Toe**](tic_tac_toe.py)                         | Starter script where you write your game; it already includes the `if __name__ == "__main__"` entry point. |
+
+### Additional Folders and Files
+
+| File / Folder                           | Description                                                                                                      |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| [**Examples**](Examples/)            | Two small scripts showing how `if __name__ == "__main__"` behaves when a file is run directly versus imported. |
+| [**Solutions**](solutions/)          | Reference solution, added later in the course.                                                                   |
+| [**pyproject.toml**](pyproject.toml) | Project configuration and dependencies.                                                                          |
+| [**uv.lock**](uv.lock)               | Pinned dependency lock file.                                                                                     |
+
+## Setup
+
+> [!NOTE]
+> Throughout these steps, text in angle brackets like `<repo-name>` is a
+> **placeholder**. Replace it, including the `< >` brackets, with your own
+> value. For example, `cd <repo-name>` becomes `cd tic-tac-toe`.
+
+### 1. Create the Repository from the Template
+
+Click **Use this template** on GitHub.
+
+When creating the repository:
+
+- Set yourself as the **Owner**
+- Choose a repository name
+- Disable **Include all branches**
+- Click **Create repository**
+
+> [!IMPORTANT]
+> If you are working in pairs or groups, only **one person** should complete
+> this step.
+
+---
+
+### 2. Add Collaborators (Pairs/Groups Only)
+
+If working with teammates:
+
+1. Open the repository on GitHub
+2. Go to **Settings → Collaborators**
+3. Add your teammates as collaborators
+4. Share the repository link with your team
+
+Teammates should accept the invitation before continuing.
+
+---
+
+### 3. Clone the Repository
+
+Copy the SSH URL from the **Code** button on GitHub, then run:
+
+```bash
+git clone <copied-ssh-url>
+```
+
+The copied SSH URL will look like
+`git@github.com:<your-username>/<repo-name>.git`.
+
+---
+
+### 4. Move into the Project Folder and Install Dependencies
+
+This installs all dependencies and creates a virtual environment in `.venv/`,
+including the Jupyter kernel (`ipykernel`).
+
+```bash
+cd <repo-name>
+uv sync
+```
+
+---
+
+### 5. Open the Project in VS Code
+
+> [!NOTE]
+> Make sure you open VS Code from the project root so it automatically detects
+> the environment created by `uv sync`.
+
+Launch VS Code from the terminal:
+
+```bash
+code .
+```
+
+If you want to work interactively, create a notebook (for example `scratch.ipynb`) and
+select the Python environment created by `uv sync` as the kernel.
+
+> [!TIP]
+> Prototype and test small pieces of your game in notebook cells, then move the working code into [**tic_tac_toe.py**](tic_tac_toe.py).
 
 
-- Install the virtual environment and the required packages by following commands:
+## Usage
 
-    ```BASH
-    pyenv local 3.11.3
-    python -m venv .venv
-    source .venv/bin/activate
-    pip install --upgrade pip
-    ```
-### **`WindowsOS`** type the following commands :
+Work through the material in order, and plan before you code.
 
-- Install the virtual environment and the required packages by following commands.
+1. Read [**01 - Assignment**](01_assignment.md) to understand what the game
+   should do.
+2. Review [**02 - Program Design**](02_program_design.md) and
+   [**03 - Intro to Pseudocode**](03_intro_to_pseudocode.md) for planning techniques.
+3. Sketch your solution using a flowchart or pseudocode.
+4. Implement and test small functions, then move working code into
+   [**tic_tac_toe.py**](tic_tac_toe.py).
+5. Connect your functions inside the `if __name__ == "__main__"` block.
+6. Run the finished game:
 
-   For `PowerShell` CLI :
+   ```bash
+   uv run python tic_tac_toe.py
+   ```
 
-    ```PowerShell
-    pyenv local 3.11.3
-    python -m venv .venv
-    .venv\Scripts\Activate.ps1
-    pip install --upgrade pip
-    ```
+### Coding practices to keep in mind
 
-    For `Git-Bash` CLI :
-    ```
-    pyenv local 3.11.3
-    python -m venv .venv
-    source .venv/Scripts/activate
-    pip install --upgrade pip
-    ```
+- Give your functions explicit, descriptive names.
+- Write a docstring for each function explaining how to call it.
+- Keep functions short, roughly 4 to 10 lines each.
 
-    **`Note:`**
-    If you encounter an error when trying to run `pip install --upgrade pip`, try using the following command:
+## References & Further Reading
 
-    ```Bash
-    python.exe -m pip install --upgrade pip
-    ```
-    
-
-## Task
-
-Write your own Tic-Tac-Toe game. The assignment file contains a description on how the game should work. It may also help you to create a good structure for your code. 
-
-Before you start, have a look at the files [program_design.md](program_design.md) and  [Intro_to_pseudocode.md](Intro_to_pseudocode.md). The techniques described there could be useful for this task. 
-
-## Minimal coding practices to keep in mind!
-
-- Functions should have explicit names.
-- Functions should have docstrings explaining how to call them
-- Functions should be between 4-10 lines of code long
-
-## Hints
-
-In the ```tic_tac_toe.py``` file you will find the special if-statement ```if __name__ == '__main__':``` if you want to know more about it have a look into the [Example folder](Examples).
-
+- [**Tic-Tac-Toe**](https://en.wikipedia.org/wiki/Tic-tac-toe):
+  Rules and background of the game you are building.
+- [**Python control flow and functions**](https://docs.python.org/3/tutorial/controlflow.html):
+  Official tutorial on loops, conditionals, and defining functions.
+- [**Python `__main__` documentation**](https://docs.python.org/3/library/__main__.html):
+  Official reference for the `if __name__ == "__main__"` entry point.
+- [**Real Python: What does `if __name__ == "__main__"` do?**](https://realpython.com/if-name-main-python/):
+  A beginner-friendly walkthrough of the script entry-point idiom.
+- [**What is Pseudocode**](https://www.geeksforgeeks.org/dsa/what-is-pseudocode-a-complete-tutorial/):
+  A complete tutorial on writing pseudocode.
+- [**Real Python: Build a Tic-Tac-Toe game**](https://realpython.com/tic-tac-toe-python/):
+  A more advanced, GUI-based take on the same game for when you want to go
+  further.
+- [**Real Python: Docstring**](https://realpython.com/how-to-write-docstrings-in-python/):
+  A guide to writing and using docstrings in Python.
