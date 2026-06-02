@@ -19,6 +19,7 @@ idea, through design and planning, and finally into implementation. The process
 is iterative, meaning that testing and feedback may require revisiting earlier
 stages before producing the final solution.
 
+---
 ### Class Diagram
 
 A class diagram focuses on data structure. It shows the main classes of a
@@ -28,7 +29,7 @@ Class diagrams are mostly independent of behavior and programming language. In
 Python, they may also include important modules. In databases, an
 Entity-Relationship diagram fulfills a similar purpose.
 
-
+---
 ### Data Flow Diagram
 
 Like a flow chart but more focusing on where the data goes. Useful to describe a
@@ -41,7 +42,7 @@ graph LR
     C --> D[Data Analysis]
     D --> E[Data Visualization]
 ```
-
+---
 ### Flowchart
 
 Drawing containing fine-grained sequence of steps including branches and loops.
@@ -62,7 +63,7 @@ flowchart LR
 
     Implement --> End([Finished])
 ```
-
+---
 ### Prototype
 
 A quick and simple implementation created to test an idea before investing time
@@ -79,7 +80,7 @@ A prototype usually focuses on answering only one or two questions, such as:
 * Is the workflow easy to use?
 * Is the performance acceptable?
 
-
+---
 ### Pseudocode
 
 A semi-formal description of an algorithm or process used to guide the
@@ -93,6 +94,7 @@ language.
 Pseudocode helps developers think through the logic before writing actual code. For more information read the 
 [Introduction to Pseudocode](03_intro_to_pseudocode.md). 
 
+---
 ### Requirements Document
 
 A detailed description of what users need (**User Requirements**), what the
@@ -128,7 +130,7 @@ Example requirements for Tic-Tac-Toe:
    * 3.2 The program shall run on a machine with at least 2 GB of memory.
    * 3.3 The program shall support Windows, macOS, and Linux.
 
-
+---
 ### Skeleton Code
 
 Skeleton code is an initial version of a program that defines the overall
@@ -153,7 +155,7 @@ reasonable and feasible before implementing the full solution.
 Ideally, skeleton code should already run successfully, even if it does not yet
 provide the final functionality.
 
-
+---
 ### User Story
 
 A short description of a feature written from the user's point of view.
