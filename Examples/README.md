@@ -1,13 +1,32 @@
-# Example
+# Examples
 
-In this two scripts ```script1.py``` and ```script2.py``` you will see how
+These two scripts, `script1.py` and `script2.py`, demonstrate how:
 
-```text
-if __name__ == '__main__':
+```python
+if __name__ == "__main__":
 ```
 
-works. First look at the first script and ask yourself what the expected output
-would look like and then run it and do the same for the second script.
+works in Python.
 
-Additionally, you can also watch this youtube video:
-<https://www.youtube.com/watch?v=fMRzuwlqfzs>
+For each script:
+
+1. Read through the code.
+2. Predict what the output will be.
+3. Run the script:
+
+   ```bash
+   uv run python script1.py
+   ```
+
+   Then repeat with:
+
+   ```bash
+   uv run python script2.py
+   ```
+4. Compare the actual output with your prediction.
+
+Pay attention to what changes when a file is executed directly versus when it is imported.
+
+If you would like a visual explanation, watch this short video:
+
+[Video Explanation](https://www.youtube.com/watch?v=fMRzuwlqfzs)
