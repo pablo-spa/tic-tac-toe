@@ -55,7 +55,7 @@ When creating the repository:
 
 - Set yourself as the **Owner**
 - Choose a repository name
-- Disable **Include all branches**
+- Enable **Include all branches**
 - Click **Create repository**
 
 > [!IMPORTANT]
