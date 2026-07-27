@@ -4,13 +4,13 @@ In programming, we want to go from an idea (an informal thought) to code (a
 precise formal language). Conducting this process is what programming really is
 about, writing the commands is only the last bit. For a small program, writing
 code might be sufficient. In a large one, we need tools that support us. Here,
-we will call them __artifacts__. We can distinguish three types of artifacts:
+we will call them **artifacts**. We can distinguish three types of artifacts:
 
-+ __Idea__ tools that help us to write down the idea and communicate it with
+* **Idea** tools that help us to write down the idea and communicate it with
   non-programmers and programmers
-+ __Design__ - formalize the idea but keep it independent of the technology
+* **Design** - formalize the idea but keep it independent of the technology
   (e.g. languages or libraries)
-+ __Coding Strategies__ – things that directly result in code
+* **Coding Strategies** – things that directly result in code
 
 <img src="./assets/program_design.png" alt="Artifacts"/>
 
@@ -20,7 +20,8 @@ is iterative, meaning that testing and feedback may require revisiting earlier
 stages before producing the final solution.
 
 ---
-### Class Diagram
+
+## Class Diagram
 
 A class diagram focuses on data structure. It shows the main classes of a
 program, their attributes, methods, and relationships.
@@ -30,6 +31,7 @@ Python, they may also include important modules. In databases, an
 Entity-Relationship diagram fulfills a similar purpose.
 
 ---
+
 ### Data Flow Diagram
 
 Like a flow chart but more focusing on where the data goes. Useful to describe a
@@ -42,13 +44,14 @@ graph LR
     C --> D[Data Analysis]
     D --> E[Data Visualization]
 ```
+
 ---
+
 ### Flowchart
 
 Drawing containing fine-grained sequence of steps including branches and loops.
 Helps to discuss algorithms and processes but is agnostic of program structure,
 data structure and programming language.
-
 
 ```mermaid
 flowchart LR    
@@ -63,7 +66,9 @@ flowchart LR
 
     Implement --> End([Finished])
 ```
+
 ---
+
 ### Prototype
 
 A quick and simple implementation created to test an idea before investing time
@@ -81,6 +86,7 @@ A prototype usually focuses on answering only one or two questions, such as:
 * Is the performance acceptable?
 
 ---
+
 ### Pseudocode
 
 A semi-formal description of an algorithm or process used to guide the
@@ -91,10 +97,11 @@ variables and how they change during execution. It focuses on the behavior of
 the solution while remaining independent of program structure and programming
 language.
 
-Pseudocode helps developers think through the logic before writing actual code. For more information read the 
-[Introduction to Pseudocode](03_intro_to_pseudocode.md). 
+Pseudocode helps developers think through the logic before writing actual code. For more information read the
+[Introduction to Pseudocode](03_intro_to_pseudocode.md).
 
 ---
+
 ### Requirements Document
 
 A detailed description of what users need (**User Requirements**), what the
@@ -131,6 +138,7 @@ Example requirements for Tic-Tac-Toe:
    * 3.3 The program shall support Windows, macOS, and Linux.
 
 ---
+
 ### Skeleton Code
 
 Skeleton code is an initial version of a program that defines the overall
@@ -142,11 +150,12 @@ Classes, functions, and modules are created, but the bodies are left empty:
 def print_board():
     pass
 
+
 def check_win():
     pass
 
-...
 
+...
 ```
 
 Skeleton code helps developers evaluate whether the planned program structure is
@@ -156,6 +165,7 @@ Ideally, skeleton code should already run successfully, even if it does not yet
 provide the final functionality.
 
 ---
+
 ### User Story
 
 A short description of a feature written from the user's point of view.
@@ -176,7 +186,8 @@ Example User Stories for Tic-Tac-Toe:
 > I won, lost, or the game ended in a draw.
 
 ## Further Reading & Resources
-- [**Class Diagram**](https://www.tutorialspoint.com/uml/uml_class_diagram.htm)
-- [**Flowchart**](https://www.programiz.com/article/flowchart-programming)
-- [**Python Skeleton Code**](https://coderivers.org/blog/python-skeleton/)
-- [**User Stories**](https://teachingagile.com/agile/user-story/what-is-user-story)
+
+* [**Class Diagram**](https://www.tutorialspoint.com/uml/uml_class_diagram.htm)
+* [**Flowchart**](https://www.programiz.com/article/flowchart-programming)
+* [**Python Skeleton Code**](https://coderivers.org/blog/python-skeleton/)
+* [**User Stories**](https://teachingagile.com/agile/user-story/what-is-user-story)

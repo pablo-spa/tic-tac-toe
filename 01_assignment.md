@@ -118,7 +118,7 @@ that just played will be declared the winner, the game will be over, and the
 script will terminate. If a winner is not found, play will continue. Keep in
 mind that there are 8 different ways for a player to get three in a row. The
 function you write to solve this part of the problem will have to implement a
-lot of logic. 
+lot of logic.
 
 >[!TIP]
 > One way to potentially make this part less code-intensive is

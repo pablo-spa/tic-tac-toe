@@ -120,7 +120,6 @@ select the Python environment created by `uv sync` as the kernel.
 > [!TIP]
 > Prototype and test small pieces of your game in notebook cells, then move the working code into [**tic_tac_toe.py**](tic_tac_toe.py).
 
-
 ## Usage
 
 Work through the material in order, and plan before you code.

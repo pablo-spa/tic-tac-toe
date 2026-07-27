@@ -23,6 +23,7 @@ For each script:
    ```bash
    uv run python script2.py
    ```
+
 4. Compare the actual output with your prediction.
 
 Pay attention to what changes when a file is executed directly versus when it is imported.
