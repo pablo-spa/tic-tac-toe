@@ -1,193 +1,79 @@
 # Program Design
 
-In programming, we want to go from an idea (an informal thought) to code (a
-precise formal language). Conducting this process is what programming really is
-about, writing the commands is only the last bit. For a small program, writing
-code might be sufficient. In a large one, we need tools that support us. Here,
-we will call them **artifacts**. We can distinguish three types of artifacts:
+Before you write any code, we need to plan our program. Programming is mostly about turning an idea into precise steps. Consider your computer being someone unfamiliar with programming at all. Explaining the problem and building a solution is easier when done stepwise. Typing the executable code is only the last part although you might easily be tempted to start coding right ahead.
 
-* **Idea** tools that help us to write down the idea and communicate it with
-  non-programmers and programmers
-* **Design** - formalize the idea but keep it independent of the technology
-  (e.g. languages or libraries)
-* **Coding Strategies** – things that directly result in code
+We use four simple steps:
 
-<img src="./assets/program_design.png" alt="Artifacts"/>
-
-The diagram above shows how software development progresses from an initial
-idea, through design and planning, and finally into implementation. The process
-is iterative, meaning that testing and feedback may require revisiting earlier
-stages before producing the final solution.
-
----
-
-## Class Diagram
-
-A class diagram focuses on data structure. It shows the main classes of a
-program, their attributes, methods, and relationships.
-
-Class diagrams are mostly independent of behavior and programming language. In
-Python, they may also include important modules. In databases, an
-Entity-Relationship diagram fulfills a similar purpose.
-
----
-
-### Data Flow Diagram
-
-Like a flow chart but more focusing on where the data goes. Useful to describe a
-pipeline-like architecture
-
-```mermaid
-graph LR
-    A[Data Source] --> B[Data Processing]
-    B --> C[Data Storage]
-    C --> D[Data Analysis]
-    D --> E[Data Visualization]
+```
+1. What should the program do?  →  2. Formulate pseudocode  →  3. Write skeleton code  →  4. Executable python code
+                ↑                                                              |
+                └──────────────── test, find problems, improve ────────────────┘
 ```
 
----
-
-### Flowchart
-
-Drawing containing fine-grained sequence of steps including branches and loops.
-Helps to discuss algorithms and processes but is agnostic of program structure,
-data structure and programming language.
-
-```mermaid
-flowchart LR    
-    Start([Start])
-
-    Start --> Idea[Describe the Idea]
-    Idea --> Design[Design the Solution]
-    Design --> Decision{Ready?}
-
-    Decision -->|No| Design
-    Decision -->|Yes| Implement[Write the Code]
-
-    Implement --> End([Finished])
-```
+You will probably go back and forth between the steps several times until you are satisfied. That is normal.
 
 ---
 
-### Prototype
+## Step 1: What should the program do?
 
-A quick and simple implementation created to test an idea before investing time
-and resources into building the final solution.
+Write down, in plain words, what your finished program must be able to do. Use the assignment as your starting point and phrase each point so you can tick it off later.
 
-A prototype is used to validate a design and reduce risk by answering specific
-questions early in the development process.
+This list is your checklist at the end.
 
-A prototype usually focuses on answering only one or two questions, such as:
-
-* Will users understand the interface?
-* Does the solution solve the original problem?
-* Is the chosen approach technically possible?
-* Is the workflow easy to use?
-* Is the performance acceptable?
+> Tip: Keep it simple. Extra features and enhancements can be introduced later.
 
 ---
 
-### Pseudocode
+## Step 2: Pseudocode
 
-A semi-formal description of an algorithm or process used to guide the
-implementation.
+Describe the flow of your program step by step in your own words, without worrying about Python syntax. Pseudocode helps you think through the logic: the loops, the decisions, and which information (variables) you need to keep track of.
 
-Pseudocode is more detailed than many other design tools because it may describe
-variables and how they change during execution. It focuses on the behavior of
-the solution while remaining independent of program structure and programming
-language.
+How to write good pseudocode is explained in [Introduction to Pseudocode](03_intro_to_pseudocode.md).
 
-Pseudocode helps developers think through the logic before writing actual code. For more information read the
-[Introduction to Pseudocode](03_intro_to_pseudocode.md).
+> Alternative: If you think more visually, you can draw the flow as a **flowchart** instead of (or in addition to) pseudocode. Boxes are steps, diamonds are decisions.
 
 ---
 
-### Requirements Document
+## Step 3: Skeleton code
 
-A detailed description of what users need (**User Requirements**), what the
-system must do (**System Requirements**), and which constraints must be
-considered (**Nonfunctional Requirements**, such as programming language,
-performance, or operating system support).
+Now translate the big blocks of your pseudocode into **functions**, but leave them empty for now. This shows you if your planned structure makes sense before you write the details.
 
-Requirements are usually created before the design phase. In large projects,
-developing requirements may take months and produce hundreds of pages of
-documentation.
-
-Requirements can later be transformed into tasks or GitHub issues.
-
-Example requirements for Tic-Tac-Toe:
-
-1. **User Requirements**
-
-   * 1.1 As a user, I want a clear game interface that displays the
-     Tic-Tac-Toe grid.
-   * 1.2 As a user, I want to make moves by selecting a row and column.
-   * 1.3 As a user, I want immediate feedback when making a move.
-   * 1.4 As a user, I want to be notified when I win.
-   * 1.5 As a user, I want to be notified when the game ends in a draw.
-
-2. **System Requirements**
-
-   * 2.1 The Tic-Tac-Toe board shall be implemented as a nested list.
-   * 2.2 Players shall be represented using `X` and `O`.
-
-3. **Nonfunctional Requirements**
-
-   * 3.1 The implementation shall be written in Python.
-   * 3.2 The program shall run on a machine with at least 2 GB of memory.
-   * 3.3 The program shall support Windows, macOS, and Linux.
-
----
-
-### Skeleton Code
-
-Skeleton code is an initial version of a program that defines the overall
-structure while leaving the implementation details unfinished.
-
-Classes, functions, and modules are created, but the bodies are left empty:
+A skeleton looks like this:
 
 ```python
-def print_board():
+def first_function():
     pass
 
-
-def check_win():
+def second_function():
     pass
 
+def main():
+    pass
 
-...
+main()
 ```
 
-Skeleton code helps developers evaluate whether the planned program structure is
-reasonable and feasible before implementing the full solution.
+`pass` is a valid python command and means "do nothing yet". The skeleton should already run without errors, even though it does nothing useful.
 
-Ideally, skeleton code should already run successfully, even if it does not yet
-provide the final functionality.
+Ask yourself:
+
+- Does every part of my pseudocode belong to one of my functions?
+- Which information does each function need (parameters) and give back (return value)?
 
 ---
 
-### User Story
+## Step 4: Code
 
-A short description of a feature written from the user's point of view.
+Fill in the functions one by one. After each function, **test it** before moving on. Small steps lets you find errors much easier.
 
-User Stories are commonly used in Agile development to describe what users want
-to achieve without specifying technical implementation details. A User Story
-should be short and focused on a single goal.
+When everything works, go back to your checklist from Step 1 and tick off each point.
 
-Example User Stories for Tic-Tac-Toe:
+---
 
-> As a player, I want to play a game of Tic-Tac-Toe against another player so
-> that I can enjoy a simple and interactive game experience.
+## Further reading (optional)
 
-> As a player, I want to receive clear feedback after each move so that I always
-> understand the current state of the game.
+In larger software projects you will meet more planning tools, for example requirements documents, user stories, class diagrams or prototypes. You don't need them for this exercise.
 
-> As a player, I want to be notified when the game ends so that I know whether
-> I won, lost, or the game ended in a draw.
-
-## Further Reading & Resources
-
-* [**Class Diagram**](https://www.tutorialspoint.com/uml/uml_class_diagram.htm)
-* [**Flowchart**](https://www.programiz.com/article/flowchart-programming)
-* [**Python Skeleton Code**](https://coderivers.org/blog/python-skeleton/)
-* [**User Stories**](https://teachingagile.com/agile/user-story/what-is-user-story)
+- [Flowchart (Wikipedia)](https://en.wikipedia.org/wiki/Flowchart)
+- [User Stories (Atlassian)](https://www.atlassian.com/agile/project-management/user-stories)
+- [Class Diagram (Wikipedia)](https://en.wikipedia.org/wiki/Class_diagram)
