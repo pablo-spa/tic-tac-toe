@@ -35,7 +35,6 @@ By the end of this repository, you should be able to:
 | File / Folder                           | Description                                                                                                      |
 | --------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | [**Examples**](examples/)            | Two small scripts showing how `if __name__ == "__main__"` behaves when a file is run directly versus imported. |
-| [**Solutions**](solutions/)          | Reference solution.|
 | [**Assets**](assets/)               | Images used in the lessons.|
 | [**pyproject.toml**](pyproject.toml) | Project configuration and dependencies.|
 | [**uv.lock**](uv.lock)               | Pinned dependency lock file.                                                                                     |
